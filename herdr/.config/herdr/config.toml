@@ -5,6 +5,10 @@ onboarding = false
 [experimental]
 pane_history = true
 
+# -- Session -----------------------------------------------------------
+[session]
+resume_agents_on_restore = false
+
 # ── Appearance ────────────────────────────────────────────────────────
 [theme]
 name = "terminal"
@@ -35,7 +39,6 @@ peach = "#ea9875"
 [ui]
 accent = "green"
 agent_panel_sort = "priority"
-# agent_priority_tokens = ["space_priority"]
 pane_borders = "auto"
 pane_gaps = false
 pane_outer_borders = true
