@@ -35,8 +35,8 @@ gui:
   theme:
     selectedLineBgColor:
       - "#45403d"
-  authorColors:
-    "*": "#d3869b"
+    authorColors:
+      "*": "#d3869b"
 
 customCommands:
   - key: "c"
