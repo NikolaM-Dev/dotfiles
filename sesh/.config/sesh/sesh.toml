@@ -77,3 +77,7 @@ path = "~/dotfiles/pi-agent/.pi/agent/"
 [[session]]
 name = " Bob"
 path = "/home/nikola/.local/share/bob/nightly/share/nvim/runtime"
+
+[[session]]
+name = "󰊿 english"
+path = "~/w/p/language-learning-feedback-loop"
