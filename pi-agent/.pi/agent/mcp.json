@@ -1,5 +1,12 @@
 {
   "mcpServers": {
+    "chrome-devtools": {
+      "args": [
+        "chrome-devtools-mcp@latest",
+        "--no-usage-statistics"
+      ],
+      "command": "vpx"
+    },
     "context7": {
       "description": "Context7 brings up-to-date, version-specific library documentation into your AI coding assistant",
       "exposure": "direct",
@@ -8,13 +15,17 @@
       },
       "url": "https://mcp.context7.com/mcp"
     },
-    "ticktick": {
-      "description": "TickTick tasks, projects, habits, focus sessions, tags and comments",
-      "exposure": "codemode",
-      "headers": {
-        "Authorization": "Bearer ${TICKTICK_TOKEN}"
-      },
-      "url": "https://mcp.ticktick.com/"
+    "donsetch": {
+      "args": [
+        "mcp",
+        "--supervised"
+      ],
+      "command": "donsetch"
+    },
+    "linear": {
+      "description": "Linear issue tracking and project management",
+      "url": "https://mcp.linear.app/mcp",
+      "enabled": false
     }
   }
 }
