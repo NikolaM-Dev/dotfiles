@@ -96,6 +96,9 @@ main() {
     --exclude="gmp-gmpopenh264" \
     --exclude="*/cache" \
     --exclude="*/cache/*" \
+    --exclude="*/storage/permanent/chrome" \
+    --exclude="*/storage/default/https+++mega.nz" \
+    --exclude="*/storage/default/moz-extension+++5f07d980-*" \
     -czf "$OUTPUT" \
     -C "$HOME/.config/zen" \
     "87cp3bps.nkl" \
@@ -108,12 +111,12 @@ main() {
   tar -tzf "$OUTPUT" >/dev/null
   log_info "Tar verified."
 
-  # prune old backups, keep last 5
+  # prune old backups, keep last 3
   local count
   count=$(ls -1 "$BACKUP_DIR"/${PROFILE_NAME}-*.tar.gz 2>/dev/null | wc -l)
-  if (( count > 5 )); then
-    log_step "Pruning old backups, keeping 5 most recent..."
-    ls -1t "$BACKUP_DIR"/${PROFILE_NAME}-*.tar.gz | tail -n +6 | while IFS= read -r old; do
+  if (( count > 3 )); then
+    log_step "Pruning old backups, keeping 3 most recent..."
+    ls -1t "$BACKUP_DIR"/${PROFILE_NAME}-*.tar.gz | tail -n +4 | while IFS= read -r old; do
       log_warn "Removing old backup: $old"
       rm -f "$old"
     done
