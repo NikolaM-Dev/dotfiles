@@ -19,7 +19,6 @@ function _packages_updates() {
   if [[ $updates -gt 0 ]]; then
     printf ""
   fi
-
 }
 
 function _connection() {
@@ -86,7 +85,7 @@ function main() {
     [ $INTERVAL = 0 ] || [ $((INTERVAL % 60)) = 0 ] && connection=$(_connection)
     INTERVAL=$((INTERVAL + 1))
 
-    sleep 1 && xsetroot -name "$packages_updates$connection $(_obs) $(_dictate) $(_volume) $(_cpu) $(_memory) $(_disk) $(_date_time)"
+    sleep 1 && xsetroot -name "$connection $(_obs) $(_dictate) $(_volume) $(_cpu) $(_memory) $(_disk) $(_date_time)"
   done
 }
 
